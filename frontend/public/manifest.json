@@ -1,6 +1,6 @@
 {
-  "name": "Synapsribe - Collaborative Document Editor",
-  "short_name": "Synapsribe",
+  "name": "Gather - Collaborative Document Editor",
+  "short_name": "Gather",
   "description": "Rich-text collaborative editor with offline support, real-time sync, and AI assistance",
   "start_url": "/",
   "display": "standalone",

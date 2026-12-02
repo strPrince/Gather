@@ -636,6 +636,18 @@ export default function Editor({ docId, initialContent, initialMetadata, onSave,
           </div>
         </div>
       </div>
+
+      <div className="editor-status-strip" aria-label="Document status">
+        <span>{editor.storage.characterCount?.characters?.() ?? '—'} characters</span>
+        <span className="editor-status-divider" />
+        <span>{editor.storage.characterCount?.words?.() ?? '—'} words</span>
+        <span className="editor-status-spacer" />
+        <button type="button" onClick={() => setZoom(Math.max(50, zoom - 10))} aria-label="Zoom out">−</button>
+        <span>{zoom}%</span>
+        <button type="button" onClick={() => setZoom(Math.min(200, zoom + 10))} aria-label="Zoom in">+</button>
+        <span className="editor-status-divider" />
+        <span className={isOnline ? 'is-online' : 'is-offline'}>{isOnline ? 'Synced' : 'Offline · saved locally'}</span>
+      </div>
     </div>
   );
 }

@@ -47,7 +47,7 @@ export default function DocumentPage() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(true);
   const [isInspectorOpen, setIsInspectorOpen] = useState(false);
-  const [isChromeCollapsed, setIsChromeCollapsed] = useState(true);
+  const [isChromeCollapsed, setIsChromeCollapsed] = useState(false);
   const editorSaveRef = useRef<(() => Promise<void>) | null>(null);
   
   // Share modal state

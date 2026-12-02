@@ -76,7 +76,7 @@ export default function Sidebar({ isOpen, onClose, isCollapsed = false, currentD
         <div className={`p-6 border-b border-white/[0.07] flex items-center justify-between ${isCollapsed ? 'md:justify-center md:px-3' : ''}`}>
           <h1 className="text-xl font-bold text-white flex items-center gap-2">
             <FileText className="w-6 h-6 text-[var(--accent)] flex-shrink-0" />
-            <span className={`whitespace-nowrap ${isCollapsed ? 'md:hidden' : ''}`}>Synapsribe</span>
+            <span className={`whitespace-nowrap ${isCollapsed ? 'md:hidden' : ''}`}>Gather</span>
           </h1>
           
           {/* Close button for mobile */}
